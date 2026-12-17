@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Headroom Recorder</title>
+    <link>https://github.com/Productions-Headroom-inc/headroom-recorder-releases</link>
+    <description>Updates for Headroom Recorder. No release has been published yet.</description>
+    <language>en</language>
+  </channel>
+</rss>
